@@ -1,0 +1,42 @@
+{
+    "version": "0.1.0",
+    "description": "Stream media from BitTorrent v1 torrents over HTTP",
+    "homepage": "https://github.com/lieranderl/seedpipe",
+    "license": "Apache-2.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/lieranderl/seedpipe/releases/download/v0.1.0/seedpipe-0.1.0-windows-x86_64.zip",
+            "hash": "2786ba02ea6f22a873d7909ed281c3cd97fbe2a01c509b4631ae572dcf27b3c8",
+            "extract_dir": "seedpipe-0.1.0-windows-x86_64"
+        },
+        "arm64": {
+            "url": "https://github.com/lieranderl/seedpipe/releases/download/v0.1.0/seedpipe-0.1.0-windows-arm64.zip",
+            "hash": "78933f04c086524adcafef230b5536c42b2bb934bac52a784609dc632d1cb640",
+            "extract_dir": "seedpipe-0.1.0-windows-arm64"
+        }
+    },
+    "bin": "seedpipe.exe",
+    "checkver": {
+        "github": "https://github.com/lieranderl/seedpipe"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/lieranderl/seedpipe/releases/download/v$version/seedpipe-$version-windows-x86_64.zip",
+                "extract_dir": "seedpipe-$version-windows-x86_64",
+                "hash": {
+                    "url": "$baseurl/SHA256SUMS",
+                    "regex": "$sha256\\s+$basename"
+                }
+            },
+            "arm64": {
+                "url": "https://github.com/lieranderl/seedpipe/releases/download/v$version/seedpipe-$version-windows-arm64.zip",
+                "extract_dir": "seedpipe-$version-windows-arm64",
+                "hash": {
+                    "url": "$baseurl/SHA256SUMS",
+                    "regex": "$sha256\\s+$basename"
+                }
+            }
+        }
+    }
+}
