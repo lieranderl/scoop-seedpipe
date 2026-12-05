@@ -1,18 +1,18 @@
 {
-    "version": "0.2.0",
+    "version": "0.3.0",
     "description": "Stream media from BitTorrent v1 torrents over HTTP",
     "homepage": "https://github.com/lieranderl/seedpipe",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/lieranderl/seedpipe/releases/download/v0.2.0/seedpipe-0.2.0-windows-x86_64.zip",
-            "hash": "eb6c65cd51397a7eb31ea2e2f450c893859c5334a7ed328fc23a9da5b96121ae",
-            "extract_dir": "seedpipe-0.2.0-windows-x86_64"
+            "url": "https://github.com/lieranderl/seedpipe/releases/download/v0.3.0/seedpipe-0.3.0-windows-x86_64.zip",
+            "hash": "3019b2e6cbfb2b1af9bbb6e13e1aafb5299570779e071420ea751398871ad777",
+            "extract_dir": "seedpipe-0.3.0-windows-x86_64"
         },
         "arm64": {
-            "url": "https://github.com/lieranderl/seedpipe/releases/download/v0.2.0/seedpipe-0.2.0-windows-arm64.zip",
-            "hash": "7c5df0ee8ed95e2c0959f9dbe52474335b71c8bc5777447db8a9121027470e32",
-            "extract_dir": "seedpipe-0.2.0-windows-arm64"
+            "url": "https://github.com/lieranderl/seedpipe/releases/download/v0.3.0/seedpipe-0.3.0-windows-arm64.zip",
+            "hash": "b616333e8029d241262d88e71279097f720e40b473554625a2f2d44a3b67700c",
+            "extract_dir": "seedpipe-0.3.0-windows-arm64"
         }
     },
     "bin": "seedpipe.exe",
