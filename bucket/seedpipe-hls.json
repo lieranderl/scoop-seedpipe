@@ -1,0 +1,46 @@
+{
+    "version": "0.6.0",
+    "description": "Stream media from BitTorrent torrents with desktop HLS playback",
+    "homepage": "https://github.com/lieranderl/seedpipe",
+    "license": "Apache-2.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/lieranderl/seedpipe/releases/download/v0.6.0/seedpipe-0.6.0-windows-x86_64-hls.zip",
+            "hash": "12181975f8fc77218ed28d732750b9b909b6f1b13ab83500c3026062d138bbfc",
+            "extract_dir": "seedpipe-0.6.0-windows-x86_64-hls"
+        },
+        "arm64": {
+            "url": "https://github.com/lieranderl/seedpipe/releases/download/v0.6.0/seedpipe-0.6.0-windows-arm64-hls.zip",
+            "hash": "21e4d305cf87e7d9f540a69eb74e7974570d40b691cb000d97e674492e07b986",
+            "extract_dir": "seedpipe-0.6.0-windows-arm64-hls"
+        }
+    },
+    "depends": "extras/gstreamer",
+    "bin": [
+        ["seedpipe.exe", "seedpipe-hls"],
+        "seedpipe-hls-worker.exe"
+    ],
+    "checkver": {
+        "github": "https://github.com/lieranderl/seedpipe"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/lieranderl/seedpipe/releases/download/v$version/seedpipe-$version-windows-x86_64-hls.zip",
+                "extract_dir": "seedpipe-$version-windows-x86_64-hls",
+                "hash": {
+                    "url": "$baseurl/SHA256SUMS",
+                    "regex": "$sha256\\s+$basename"
+                }
+            },
+            "arm64": {
+                "url": "https://github.com/lieranderl/seedpipe/releases/download/v$version/seedpipe-$version-windows-arm64-hls.zip",
+                "extract_dir": "seedpipe-$version-windows-arm64-hls",
+                "hash": {
+                    "url": "$baseurl/SHA256SUMS",
+                    "regex": "$sha256\\s+$basename"
+                }
+            }
+        }
+    }
+}
