@@ -1,18 +1,18 @@
 {
-    "version": "1.0.0",
+    "version": "1.0.1",
     "description": "Stream media from BitTorrent torrents with desktop HLS playback",
     "homepage": "https://github.com/lieranderl/seedpipe",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/lieranderl/seedpipe/releases/download/v1.0.0/seedpipe-1.0.0-windows-x86_64-hls.zip",
-            "hash": "056120a40e382eda5dea71fa5c99c00466ca122ce8c64f78058ca7ff6e33d4d4",
-            "extract_dir": "seedpipe-1.0.0-windows-x86_64-hls"
+            "url": "https://github.com/lieranderl/seedpipe/releases/download/v1.0.1/seedpipe-1.0.1-windows-x86_64-hls.zip",
+            "hash": "c1549e500b57ee9cdbeda10c41ef3fd4b833c476747d7fbebc5e49f876644b38",
+            "extract_dir": "seedpipe-1.0.1-windows-x86_64-hls"
         },
         "arm64": {
-            "url": "https://github.com/lieranderl/seedpipe/releases/download/v1.0.0/seedpipe-1.0.0-windows-arm64-hls.zip",
-            "hash": "35ed3e94d32a437093f74191a688453b968828e216ffa3d2e6faa757cdc6c232",
-            "extract_dir": "seedpipe-1.0.0-windows-arm64-hls"
+            "url": "https://github.com/lieranderl/seedpipe/releases/download/v1.0.1/seedpipe-1.0.1-windows-arm64-hls.zip",
+            "hash": "2fed48b34fc6f28298251f1777c9e4eac09b650783238ffaa9db07058949987d",
+            "extract_dir": "seedpipe-1.0.1-windows-arm64-hls"
         }
     },
     "depends": "extras/gstreamer",
