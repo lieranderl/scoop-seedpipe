@@ -1,18 +1,18 @@
 {
-    "version": "1.5.0",
+    "version": "1.5.1",
     "description": "Stream media from BitTorrent v1 torrents over HTTP",
     "homepage": "https://github.com/lieranderl/seedpipe",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/lieranderl/seedpipe/releases/download/v1.5.0/seedpipe-1.5.0-windows-x86_64.zip",
-            "hash": "0fb0caeea02ce7439fd299f36e1fc19868b39c78cb4214ff7e3da62edf24b259",
-            "extract_dir": "seedpipe-1.5.0-windows-x86_64"
+            "url": "https://github.com/lieranderl/seedpipe/releases/download/v1.5.1/seedpipe-1.5.1-windows-x86_64.zip",
+            "hash": "1cdea471b91a645988d276b8d31b49e7463914fb1242d10e92ac78058297cbf3",
+            "extract_dir": "seedpipe-1.5.1-windows-x86_64"
         },
         "arm64": {
-            "url": "https://github.com/lieranderl/seedpipe/releases/download/v1.5.0/seedpipe-1.5.0-windows-arm64.zip",
-            "hash": "f3b2888b4bac39b70be42973deaf94125987ca483aa6fa0b612f37ae89f5888a",
-            "extract_dir": "seedpipe-1.5.0-windows-arm64"
+            "url": "https://github.com/lieranderl/seedpipe/releases/download/v1.5.1/seedpipe-1.5.1-windows-arm64.zip",
+            "hash": "370c430193708f3c3de93ef875c694a84adaab40571e795c5e0a9fdb8ee23465",
+            "extract_dir": "seedpipe-1.5.1-windows-arm64"
         }
     },
     "bin": "seedpipe.exe",
