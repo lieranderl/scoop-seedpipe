@@ -1,20 +1,26 @@
 {
-    "version": "1.5.2",
-    "description": "Stream media from BitTorrent torrents with desktop HLS playback",
+    "version": "1.6.0",
+    "description": "Former HLS package: seedpipe together with GStreamer",
     "homepage": "https://github.com/lieranderl/seedpipe",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/lieranderl/seedpipe/releases/download/v1.5.2/seedpipe-1.5.2-windows-x86_64-hls.zip",
-            "hash": "cf3f6b6350094a48bc1c20c7856dc3d21c47c565a3dbbecba76b498fa149a5a9",
-            "extract_dir": "seedpipe-1.5.2-windows-x86_64-hls"
+            "url": "https://github.com/lieranderl/seedpipe/releases/download/v1.6.0/seedpipe-1.6.0-windows-x86_64.zip",
+            "hash": "07100c14a650ca524628ea51a4a9f4e472036cdb4cd2006035419ef1cd285b9d",
+            "extract_dir": "seedpipe-1.6.0-windows-x86_64"
         },
         "arm64": {
-            "url": "https://github.com/lieranderl/seedpipe/releases/download/v1.5.2/seedpipe-1.5.2-windows-arm64-hls.zip",
-            "hash": "b10b004d83f782cdb948a6f2ddd045b5c05b0a522ed498534722743f7d961e38",
-            "extract_dir": "seedpipe-1.5.2-windows-arm64-hls"
+            "url": "https://github.com/lieranderl/seedpipe/releases/download/v1.6.0/seedpipe-1.6.0-windows-arm64.zip",
+            "hash": "673d75d38aaba8a6940099801b5a13c925961d0dc52e69d591248f711b4274dd",
+            "extract_dir": "seedpipe-1.6.0-windows-arm64"
         }
     },
+    "notes": [
+        "seedpipe now includes HLS, and seedpipe-hls will be removed in a later release.",
+        "To switch: scoop install extras/gstreamer seedpipe/seedpipe, then scoop uninstall seedpipe-hls,",
+        "and run seedpipe where you ran seedpipe-hls.",
+        "If HLS does not start, install the Microsoft Visual C++ runtime: https://aka.ms/vc14/vc_redist.x64.exe (ARM64: https://aka.ms/vc14/vc_redist.arm64.exe)"
+    ],
     "depends": "extras/gstreamer",
     "bin": [
         ["seedpipe.exe", "seedpipe-hls"],
@@ -26,16 +32,16 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/lieranderl/seedpipe/releases/download/v$version/seedpipe-$version-windows-x86_64-hls.zip",
-                "extract_dir": "seedpipe-$version-windows-x86_64-hls",
+                "url": "https://github.com/lieranderl/seedpipe/releases/download/v$version/seedpipe-$version-windows-x86_64.zip",
+                "extract_dir": "seedpipe-$version-windows-x86_64",
                 "hash": {
                     "url": "$baseurl/SHA256SUMS",
                     "regex": "$sha256\\s+$basename"
                 }
             },
             "arm64": {
-                "url": "https://github.com/lieranderl/seedpipe/releases/download/v$version/seedpipe-$version-windows-arm64-hls.zip",
-                "extract_dir": "seedpipe-$version-windows-arm64-hls",
+                "url": "https://github.com/lieranderl/seedpipe/releases/download/v$version/seedpipe-$version-windows-arm64.zip",
+                "extract_dir": "seedpipe-$version-windows-arm64",
                 "hash": {
                     "url": "$baseurl/SHA256SUMS",
                     "regex": "$sha256\\s+$basename"

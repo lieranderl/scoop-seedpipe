@@ -1,19 +1,22 @@
 {
-    "version": "1.5.2",
+    "version": "1.6.0",
     "description": "Stream media from BitTorrent v1 torrents over HTTP",
     "homepage": "https://github.com/lieranderl/seedpipe",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/lieranderl/seedpipe/releases/download/v1.5.2/seedpipe-1.5.2-windows-x86_64.zip",
-            "hash": "f0cc612b53fe4d0b16b0e017e50b0c7800d1be1ede676185ff0e2fae8804b7c7",
-            "extract_dir": "seedpipe-1.5.2-windows-x86_64"
+            "url": "https://github.com/lieranderl/seedpipe/releases/download/v1.6.0/seedpipe-1.6.0-windows-x86_64.zip",
+            "hash": "07100c14a650ca524628ea51a4a9f4e472036cdb4cd2006035419ef1cd285b9d",
+            "extract_dir": "seedpipe-1.6.0-windows-x86_64"
         },
         "arm64": {
-            "url": "https://github.com/lieranderl/seedpipe/releases/download/v1.5.2/seedpipe-1.5.2-windows-arm64.zip",
-            "hash": "3e3280869cf44c8ad21e76aef84b4871b7cc81d0b7d91b1e7c383dd6a0133445",
-            "extract_dir": "seedpipe-1.5.2-windows-arm64"
+            "url": "https://github.com/lieranderl/seedpipe/releases/download/v1.6.0/seedpipe-1.6.0-windows-arm64.zip",
+            "hash": "673d75d38aaba8a6940099801b5a13c925961d0dc52e69d591248f711b4274dd",
+            "extract_dir": "seedpipe-1.6.0-windows-arm64"
         }
+    },
+    "suggest": {
+        "MKV playback in the browser (serve --web-hls)": "extras/gstreamer"
     },
     "bin": "seedpipe.exe",
     "checkver": {
