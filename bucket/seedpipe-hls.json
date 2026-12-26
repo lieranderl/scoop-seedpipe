@@ -1,18 +1,18 @@
 {
-    "version": "1.6.0",
+    "version": "1.6.1",
     "description": "Former HLS package: seedpipe together with GStreamer",
     "homepage": "https://github.com/lieranderl/seedpipe",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/lieranderl/seedpipe/releases/download/v1.6.0/seedpipe-1.6.0-windows-x86_64.zip",
-            "hash": "07100c14a650ca524628ea51a4a9f4e472036cdb4cd2006035419ef1cd285b9d",
-            "extract_dir": "seedpipe-1.6.0-windows-x86_64"
+            "url": "https://github.com/lieranderl/seedpipe/releases/download/v1.6.1/seedpipe-1.6.1-windows-x86_64.zip",
+            "hash": "22810a8ae5161323b50136d686e9c94a399bd5454fc680264eb9f0dcc2979c5b",
+            "extract_dir": "seedpipe-1.6.1-windows-x86_64"
         },
         "arm64": {
-            "url": "https://github.com/lieranderl/seedpipe/releases/download/v1.6.0/seedpipe-1.6.0-windows-arm64.zip",
-            "hash": "673d75d38aaba8a6940099801b5a13c925961d0dc52e69d591248f711b4274dd",
-            "extract_dir": "seedpipe-1.6.0-windows-arm64"
+            "url": "https://github.com/lieranderl/seedpipe/releases/download/v1.6.1/seedpipe-1.6.1-windows-arm64.zip",
+            "hash": "7d97aea9dd0b5c6c33cb738d4ede6f250e7a016335d5eb24dae4db9113cad71a",
+            "extract_dir": "seedpipe-1.6.1-windows-arm64"
         }
     },
     "notes": [
